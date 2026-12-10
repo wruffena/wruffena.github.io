@@ -1,15 +1,16 @@
 ---
-title: "Spontaneous stochasticity and anomalous dissipation in collapsing wave turbulence"
+title: "Wave collapse proliferation as a mechanism for anomalous dissipation and spontaneous stochasticity"
 collection: publications
-category: preprints
+category: manuscripts
 permalink: /publication/CollapsingWaveTurbulence
-excerpt: 'We study how vanishing regularizations of a finite-time wave collapse lead to nonunique post-collapse dynamics, anomalous dissipation and persistent probabilistic uncertainty.'
+link: 'https://doi.org/10.1103/ms7s-4mw3'
+excerpt: 'We show that proliferation of wave collapse events in the vanishing-regularization limit connects anomalous dissipation with spontaneous stochasticity in a nonlinear dispersive equation.'
 date: 2026-07-21
-venue: 'arXiv Preprint'
-paperurl: 'https://arxiv.org/pdf/2607.18788'
+venue: 'Physical Review Fluids (accepted 13 November 2026)'
+paperurl: 'https://arxiv.org/pdf/2607.18788v3'
 ---
 ## Abstract
 
-We study a focusing Majda–McLaughlin–Tabak-type equation whose classical solution ends in finite-time wave collapse. Viscous diffusion and nonlinear saturation both regularize the collapse, but their vanishing-regularization limits produce different post-collapse behavior: the viscous approximation dissipates mass anomalously, while the saturating approximation remains conservative.
+Anomalous dissipation and spontaneous stochasticity are signatures of the roughness of the inviscid limit in fluid turbulence. We investigate these phenomena in a nonlinear dispersive equation undergoing finite-time blowup, known as wave collapse. Collapse is arrested by two regularization mechanisms, one dissipative and one conservative. An isolated collapse has a vanishing effect in the inviscid limit, but the number of collapse events diverges as the regularization vanishes. Their proliferation enables sustained dissipation in the dissipative case and prevents either regularization from selecting a single inviscid solution. Vanishing random perturbations yield numerical evidence for a statistical limit in which randomness persists.
 
-Small perturbations of either the regularization parameter or the initial condition generate finite uncertainty after collapse. The resulting probability laws place collapsing wave turbulence within the framework of spontaneous stochasticity and identify collapse events as localized sources of uncertainty.
+Published in [*Physical Review Fluids*](https://doi.org/10.1103/ms7s-4mw3). [Latest arXiv version (v3)](https://arxiv.org/abs/2607.18788).
