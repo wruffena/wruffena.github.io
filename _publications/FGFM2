@@ -3,6 +3,7 @@ title: "Numerical simulations of a stochastic dynamics leading to cascades and l
 collection: publications
 category: manuscripts
 permalink: /publication/FGFM2
+link: 'https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.6.033048'
 excerpt: 'We simulate a simple stochastic PDE that moves energy from large to small scales, much like a turbulent cascade. The resulting fields reproduce the roughness and spectra predicted by the model in one, two, and three dimensions.'
 date: 2024-07-10
 venue: 'Physical Review Research'

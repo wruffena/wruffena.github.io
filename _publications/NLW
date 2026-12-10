@@ -3,6 +3,7 @@ title: "Numerical study of probabilistic well-posedness of one dimensional fract
 collection: publications
 category: preprints
 permalink: /publication/NLW
+link: 'https://arxiv.org/abs/2604.05938'
 excerpt: 'We use numerical experiments to see two competing low-regularity behaviors in a nonlinear wave equation: deterministic norm inflation and stability for randomized initial data. The computations make probabilistic well-posedness visible in both subcritical and supercritical regimes.'
 date: 2026-04-07
 venue: 'ArXiv Preprint'

@@ -3,6 +3,7 @@ title: "A linear model of dynamical sea wavenumber spectra"
 collection: publications
 category: conferences
 permalink: /publication/STUOD
+link: 'https://link.springer.com/chapter/10.1007/978-3-032-12749-5_2'
 excerpt: 'We design a linear stochastic model that evolves toward a chosen sea-wave spectrum. Two-dimensional simulations show how transport in Fourier space can generate the standard JONSWAP spectrum.'
 date: 2026-03-01
 venue: 'Stochastic Transport in Upper Ocean Dynamics Annual Workshop'

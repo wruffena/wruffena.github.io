@@ -3,6 +3,7 @@ title: "Toy model of turbulent shear flow using vortons"
 collection: publications
 category: manuscripts
 permalink: /publication/vortons
+link: 'https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.10.054601'
 excerpt: 'We reduce a turbulent shear flow to a sparse interaction between a large-scale flow and a handful of intense vortex-like structures. Even this minimal model transitions from laminar to turbulent behavior and recovers familiar dissipation scalings.'
 date: 2025-05-01
 venue: 'Physical Review Fluids'

@@ -4,6 +4,7 @@ stochastic representation as a Gaussian Multiplicative Chaos"
 collection: publications
 category: manuscripts
 permalink: /publication/SpaceTimeGMC
+link: 'https://comptes-rendus.academie-sciences.fr/physique/articles/10.5802/crphys.283/'
 excerpt: 'We extend Gaussian multiplicative chaos from a spatial model of turbulent dissipation to a fully space-time one. Comparisons with direct Navier–Stokes simulations test whether the model captures how intense dissipation events evolve.'
 date: 2026-06-05
 venue: 'Comptes Rendus. Physique, 27, 275–305'
