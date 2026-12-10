@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/RandomMatthieu
 link: 'https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/spatiotemporal-random-synthetic-turbulent-velocity-field-the-underlying-gaussian-structure/5686250725BCEC52F0D1D8E8E48C68A5'
+authors: 'Matthieu Chatelain, Júlia Domingues Lemos, **Wandrille Ruffenach**, Mickael Bourgoin, Charles-Edouard Bréhier, Laurent Chevillard, Ilias Sibgatullin, Romain Volk'
 excerpt: 'We build a fast, causal random velocity field that captures the spatial and temporal statistics of three-dimensional turbulence at the Gaussian level. Its predictions and numerical implementation are checked against direct Navier–Stokes simulations.'
 date: 2026-03-02
 venue: 'Journal of Fluid Mechanics, 1030, A23'

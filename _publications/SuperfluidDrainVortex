@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/SuperfluidDrainVortex
 link: 'https://link.springer.com/article/10.1007/s10909-023-02943-9'
+authors: '**Wandrille Ruffenach**, Luca Galantucci, Carlo F. Barenghi'
 excerpt: 'We model what a familiar drain vortex becomes in a superfluid, where circulation is quantized and viscosity is absent. The calculation shows that radial draining twists a bundle of vortex lines and strengthens the flow into the drain.'
 date: 2023-02-07
 venue: 'Journal of Low Temperature Physics'

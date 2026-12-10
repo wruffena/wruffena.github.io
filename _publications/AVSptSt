@@ -4,6 +4,7 @@ collection: publications
 category: preprints
 permalink: /publication/AVSpSt
 link: 'https://arxiv.org/abs/2509.15683'
+authors: '**Wandrille Ruffenach**, Eric Simonnet, Nicolas Valade'
 excerpt: 'We show that the Armstrong–Vicol advection-diffusion equation selects a non-Dirac measure in the inviscid limit, linking Eulerian and Lagrangian spontaneous stochasticity to anomalous dissipation.'
 date: 2025-09-19
 venue: 'ArXiv Preprint'
